@@ -20,3 +20,8 @@ etGPU のマニュアルです。etGPU は、Apple silicon Mac で外部 GPU を
 - Support: https://etgpu.com/support/
 
 The pages here follow etgpu.com and etgpu.io. Where they differ, those sites are the source.
+
+## License
+
+© KAIZU ELECTRIC CORPORATION. The text is licensed under [CC BY 4.0](LICENSE): you may copy and adapt it if you credit the source.
+本文は [CC BY 4.0](LICENSE) で公開しています。出典を示せば転載・改変できます。
