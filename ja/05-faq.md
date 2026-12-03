@@ -2,7 +2,7 @@
 
 ## Intel Mac で使えますか
 
-使えません。Apple silicon 搭載の Mac と macOS 14 以降が必要です。
+使えません。Apple silicon 搭載の Mac と macOS 26 以降が必要です。
 
 ## eGPU はいつ使えるようになりますか
 

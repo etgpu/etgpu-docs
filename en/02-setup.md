@@ -3,7 +3,7 @@
 ## Requirements
 
 - A Mac with Apple silicon
-- macOS 14 or later
+- macOS 26 or later
 
 ## Install
 

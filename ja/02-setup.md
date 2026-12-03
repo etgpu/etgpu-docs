@@ -3,7 +3,7 @@
 ## 動作環境
 
 - Apple silicon 搭載の Mac
-- macOS 14 以降
+- macOS 26 以降
 
 ## インストール
 

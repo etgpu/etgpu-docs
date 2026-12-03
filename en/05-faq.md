@@ -2,7 +2,7 @@
 
 ## Does it run on Intel Macs?
 
-No. It needs a Mac with Apple silicon and macOS 14 or later.
+No. It needs a Mac with Apple silicon and macOS 26 or later.
 
 ## When will eGPUs work?
 
